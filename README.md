@@ -6,6 +6,7 @@ coding practise
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/miss-aka/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/miss-aka/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/miss-aka/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/miss-aka/DSA/tree/master/0027-remove-element) |
@@ -15,6 +16,7 @@ coding practise
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/miss-aka/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/miss-aka/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/miss-aka/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/miss-aka/DSA/tree/master/0027-remove-element) |
@@ -30,4 +32,8 @@ coding practise
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/miss-aka/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/miss-aka/DSA/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
