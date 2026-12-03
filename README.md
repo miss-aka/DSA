@@ -13,6 +13,7 @@ coding practise
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/miss-aka/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/miss-aka/DSA/tree/master/0283-move-zeroes) |
 | [0611-valid-triangle-number](https://github.com/miss-aka/DSA/tree/master/0611-valid-triangle-number) |
+| [0643-maximum-average-subarray-i](https://github.com/miss-aka/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/miss-aka/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
@@ -41,4 +42,8 @@ coding practise
 | ------- |
 | [0011-container-with-most-water](https://github.com/miss-aka/DSA/tree/master/0011-container-with-most-water) |
 | [0611-valid-triangle-number](https://github.com/miss-aka/DSA/tree/master/0611-valid-triangle-number) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/miss-aka/DSA/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
