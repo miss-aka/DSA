@@ -11,6 +11,7 @@ coding practise
 | [0026-remove-duplicates-from-sorted-array](https://github.com/miss-aka/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/miss-aka/DSA/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/miss-aka/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/miss-aka/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/miss-aka/DSA/tree/master/0283-move-zeroes) |
 | [0611-valid-triangle-number](https://github.com/miss-aka/DSA/tree/master/0611-valid-triangle-number) |
 | [0643-maximum-average-subarray-i](https://github.com/miss-aka/DSA/tree/master/0643-maximum-average-subarray-i) |
@@ -37,6 +38,7 @@ coding practise
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/miss-aka/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/miss-aka/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0611-valid-triangle-number](https://github.com/miss-aka/DSA/tree/master/0611-valid-triangle-number) |
 ## Greedy
 |  |
@@ -46,6 +48,11 @@ coding practise
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/miss-aka/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/miss-aka/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/miss-aka/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/miss-aka/DSA/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
